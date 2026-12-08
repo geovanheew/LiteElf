@@ -1,0 +1,2 @@
+﻿html { background-color: #181818 !important; filter: invert(0.92) hue-rotate(180deg) !important; }
+                  img, video, picture, canvas, iframe, svg { filter: invert(1) hue-rotate(180deg) !important; }
